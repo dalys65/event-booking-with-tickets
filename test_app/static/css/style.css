@@ -1,0 +1,100 @@
+h1 {
+    text-align: center;
+    padding-top: 30px;
+ }
+ body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+ }
+ 
+ 
+ .navbar {
+    background-color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+ }
+ 
+ 
+ .logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+ }
+ 
+ 
+ .nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+ }
+ 
+ 
+ .nav-links li {
+    margin-left: 20px;
+ }
+ 
+ 
+ .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+ }
+ .nav-links a:hover {
+    color: #00bcd4;
+ }
+
+ .btn.btn-info {
+    display: block;
+    margin: 20px auto; /* centers it horizontally */
+    text-align: center;
+    width: 50%;
+}
+
+.btn-submit {
+    background-color: #007bff;       /* Bootstrap blue */
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-submit:hover {
+    background-color: #0056b3;       /* darker on hover */
+    transform: scale(1.05);
+  }
+ 
+
+  .bookBtn {
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #007bff;
+    color: #007bff;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    width: 50%;
+    text-size-adjust: 2px;
+  }
+
+  .page-container {
+    max-width: 90%;          /* Keeps content from stretching too wide */
+    margin: 50px auto;       /* Centers horizontally, adds top/bottom spacing */
+    background-color: #f9f9f9; /* Gives subtle contrast from background */
+    border-radius: 10px;     /* Makes it look smoother and more modern */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Adds soft shadow for depth */
+    padding: 10px;           /* Adds space inside the container */
+}
+
+.col-sm-1 {
+    width: 80%;
+    margin: 0 auto;
+
+}

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="page-container">
+    <h2>Bookings for My Events</h2>
+
+    <ul>
+    {% for t in tickets %}
+        <li>
+            Event: {{ t.event.name }} <br>
+            Customer: {{ t.customer.username }} <br>
+            Tickets: {{ t.quantity }} <br>
+            Total: €{{ t.total_price }} <br>
+            Date Booked: {{ t.date_booked }}
+        </li>
+    {% empty %}
+        <li>No bookings yet.</li>
+    {% endfor %}
+    </ul>
+    
+      </tbody>
+    </table>
+    <p class="text-center mt-5">You have no bookings.</p>
+</div>
+
+{% endblock %}

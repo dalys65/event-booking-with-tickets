@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block title %}
+    User Signup
+{% endblock %}
+
+{%  block content %}
+
+
+<form method="POST", action="." class="page-container">
+    <h1> Sign up </h1>
+    {% csrf_token %}
+    <div class="col-sm-1">
+    {{form | crispy}}
+    </div>
+    <br>
+    <button class="bookBtn">Sign up</button>
+</form>
+{%  endblock %}
